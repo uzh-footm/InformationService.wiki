@@ -9,12 +9,6 @@ In the picture below can be found all of the REST endpoint of the application. F
 
 ![REST end points](https://i.imgur.com/vDvsfR7.png)
 
-FOLLOW BEST PRACTICES 
+### Testing
 
-
----- 
-
-Struktura e dropwizard 
- dao - > 
-
-
+In order to ensure that we have a fully working web application we have tested each part of the application using dropwizard-testing module to test resource classes, representation classes, serialization, deserialization, client implementation.
