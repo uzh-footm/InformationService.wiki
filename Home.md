@@ -13,6 +13,14 @@ In the picture below can be found all of the REST endpoint of the application. F
 
 In order to ensure that we have a fully working web application we have tested each part of the application using dropwizard-testing module to test resource classes, representation classes, serialization, deserialization, client implementation.
 
-### Documentation 
 
-Java-doc documentation for the micro-service could be found on https://uzh-footm.github.io/InformationService/
+### CI
+
+Travis CI is used for continuous integration, it does the following jobs.
+
+    Building
+    Testing
+    Pushing the docker image to docker registry (docker image is built using the maven-Spotify plugin)
+    Pushing the Javadoc to Github pages ( https://uzh-footm.github.io/InformationService/ )
+    Pushing the code or analysis to sonarCloud
+    Integrated with coveralls
